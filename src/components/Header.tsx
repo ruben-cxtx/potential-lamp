@@ -1,5 +1,6 @@
 import logo from '../assets/react.svg';
 import { useState } from 'react';
+import { Link } from "react-router-dom";
 
 interface NavLinks {
     id: string;
@@ -22,7 +23,7 @@ const navLinks: NavLinks[] = [{
 }, {
     id: 'link4',
     name: 'Dashboard',
-    url: '/'
+    url: '/dashboard'
 }
 ]
 
@@ -65,7 +66,7 @@ export default function Header() {
     </button>
     <ul className="mt-16 flex flex-col items-center gap-6 md:mt-0 md:flex-row md:gap-4">
                 {navLinks.map(({id, name, url}) => {
-                    return <li key={id}><a href={url} className="rounded-xl px-7 py-4 text-xl md:text-base hover:text-cyan-400 hover:underline md:px-4 md:py-3 md:rounded-2xl transition-all duration-300 focus:text-cyan-500 focus:outline-2 focus:outline-cyan-500 active:bg-cyan-700" onClick={handleCloseMenu}>{name}</a></li>
+                    return <li key={id}><Link to={url} className="rounded-xl px-7 py-4 text-xl md:text-base hover:text-cyan-400 hover:underline md:px-4 md:py-3 md:rounded-2xl transition-all duration-300 focus:text-cyan-500 focus:outline-2 focus:outline-cyan-500 active:bg-cyan-700" onClick={handleCloseMenu}>{name}</Link></li>
                 })}
     </ul>
     </nav>

@@ -1,5 +1,5 @@
 import PricingCard from "./PricingCard";
-import { clothingPlans } from "../types/pricing";
+import { clothingPlans } from "../../types/pricing";
 
 interface PricingSectionProps {
   onTogglePress: () => void;

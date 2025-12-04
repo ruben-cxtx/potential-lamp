@@ -1,6 +1,6 @@
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import { faCheck } from '@fortawesome/free-solid-svg-icons'
-import Button from './Button'
+import Button from '../Button'
 export default function PricingCard({id, name, monthlyPrice, description, features, isMostPopular, billingPlan, color} : {id: string, name: string, monthlyPrice: number, description: string, features: string[], isMostPopular:boolean, billingPlan: string, color: string})  {
 
 

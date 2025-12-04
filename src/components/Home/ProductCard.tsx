@@ -1,4 +1,4 @@
-import Button from "./Button"
+import Button from "../Button"
 
 export default function ProductCard({name, price, imageUrl, badges, onSale, salePrice }: {name: string, price: number, description: string, imageUrl: string, badges: string[], onSale: boolean, salePrice:number | undefined}) {
 
